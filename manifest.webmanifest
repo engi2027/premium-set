@@ -1,0 +1,26 @@
+{
+ "name": "ชุดเซ็ทพรีเมียม ปีใหม่ 2570",
+ "short_name": "ชุดเซ็ทพรีเมียม",
+ "display": "standalone",
+ "background_color": "#1b2546",
+ "theme_color": "#1b2546",
+ "scope": "./",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
