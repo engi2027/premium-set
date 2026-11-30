@@ -200,7 +200,7 @@ const BIZ=/ไม่พบโต๊ะ|สิทธิ์|รหัส|อีเ
 async function run(fn,...a){
   for(let i=0;;i++){
     try{return await run1(fn,...a)}
-    catch(e){const m=(e&&e.message)||String(e);if(i>=3||BIZ.test(m))throw e;await new Promise(r=>setTimeout(r,800*(i+1)+Math.random()*1200))}
+    catch(e){const m=(e&&e.message)||String(e);if(i>=5||BIZ.test(m))throw e;await new Promise(r=>setTimeout(r,800*(i+1)+Math.random()*1200))}
   }
 }
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
